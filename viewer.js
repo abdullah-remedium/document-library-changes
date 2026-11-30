@@ -34,10 +34,10 @@ if (typeof viewer.showModal === 'function') {
 
 const sectionLinks = [...document.querySelectorAll('.section-nav a')];
 function updateLocation() {
-  const target = document.getElementById(location.hash.slice(1));
-  const selectedArea = target?.closest('.area');
+  const target = document.getElementById(location.hash.slice(1) || 'documents');
+  const currentArea = target?.closest('.area');
   for (const link of sectionLinks) {
-    if (link.hash === `#${selectedArea?.id}`) link.setAttribute('aria-current', 'location');
+    if (link.hash === `#${currentArea?.id}`) link.setAttribute('aria-current', 'location');
     else link.removeAttribute('aria-current');
   }
 }

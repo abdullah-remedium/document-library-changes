@@ -99,6 +99,16 @@
           </figure>
         </div>
       </article>
+      <article class="comparison" id="move-access">
+        <header><h3>Confirm changes to access before moving</h3><p>When a selection includes files and folders that inherit different access at the destination, the confirmation lists the affected items. Cancelling leaves them at the source.</p></header>
+        <div class="frames frames-single">
+          <figure class="frame">
+            <figcaption><span class="stage stage-after">After</span> Access confirmation for a document and folder</figcaption>
+            <a class="screenshot" href="assets/after-move-access.png"><img src="assets/after-move-access.png" width="1440" height="960" loading="lazy" alt="Move confirmation listing the selected folder and document that would change access in the restricted destination."></a>
+          </figure>
+        </div>
+        <p class="frame-note">The previous move dialog did not list document access changes.</p>
+      </article>
       <article class="comparison" id="pdf-viewer">
         <header><h3>Read a PDF on its own page</h3><p>The reader frames the tabs and PDF controls together and gives the upload date and author their own labels.</p></header>
         <div class="frames">
@@ -165,6 +175,16 @@
             </figure>
           </div>
         </details>
+        <details class="follow-up" id="replace-returned-evidence">
+          <summary>Replace a version after changes are requested</summary>
+          <p class="frame-note">Choose a different version to start a new review. The other submitted files stay pinned, and the previous decision stays in history.</p>
+          <div class="frames frames-single">
+            <figure class="frame">
+              <figcaption><span class="stage stage-after">After</span> Choose a replacement version</figcaption>
+              <a class="screenshot" href="assets/after-returned-evidence-version.png"><img src="assets/after-returned-evidence-version.png" width="1440" height="960" loading="lazy" alt="A requirement marked Changes requested with two evidence files and a version picker offering a replacement for one file."></a>
+            </figure>
+          </div>
+        </details>
       </article>
     </section>
     <section class="area" id="review-board" aria-labelledby="review-title">
@@ -184,6 +204,16 @@
             <a class="screenshot" href="assets/after-review-board.png"><img src="assets/after-review-board.png" width="1440" height="960" loading="lazy" alt="Updated Review board with three columns and a Last 14 days label under Done."></a>
           </figure>
         </div>
+        <details class="follow-up" id="review-document-actions">
+          <summary>Open the document actions without leaving the board</summary>
+          <p class="frame-note">The same document menu is available from a checklist requirement and from the Review board. Preview and Download still use the version attached to the review.</p>
+          <div class="frames frames-single">
+            <figure class="frame">
+              <figcaption><span class="stage stage-after">After</span> Shared document menu on the Review board</figcaption>
+              <a class="screenshot" href="assets/after-review-document-actions.png"><img src="assets/after-review-document-actions.png" width="1440" height="960" loading="lazy" alt="The review detail panel with the document actions menu open beside the submitted version."></a>
+            </figure>
+          </div>
+        </details>
       </article>
       <article class="comparison" id="review-moves">
         <header><h3>Move a card and confirm the outcome</h3><p>Dragging highlights the destination. Dropping on Done opens Finish review; choosing Reject requires a note.</p></header>
@@ -243,7 +273,7 @@
         <div><h2 id="home-title">Home</h2><p>See the open checklist cycles that need your attention.</p></div>
       </header>
       <article class="comparison" id="home-trackers">
-        <header><h3>See checklist progress at a glance</h3><p>Checklist trackers shows the assigned total and a breakdown of requirement statuses. View all assigned checklists opens a dedicated list.</p></header>
+        <header><h3>See checklist progress at a glance</h3><p>Checklist trackers shows the assigned total and a breakdown of requirement statuses. Each tracker opens the cycle where you were assigned or asked to review. View all assigned checklists opens a dedicated list.</p></header>
         <div class="frames frames-detail">
           <figure class="frame">
             <figcaption><span class="stage">Before</span> My checklist progress</figcaption>
@@ -251,7 +281,7 @@
           </figure>
           <figure class="frame">
             <figcaption><span class="stage stage-after">After</span> Checklist trackers</figcaption>
-            <a class="screenshot" href="assets/after-home-trackers.png"><img src="assets/after-home-trackers.png" width="1344" height="659" loading="lazy" alt="Home's Checklist trackers card with assigned totals, status breakdowns and a view-all link."></a>
+            <a class="screenshot" href="assets/after-home-trackers.png"><img src="assets/after-home-trackers.png" width="1344" height="719" loading="lazy" alt="Home's Checklist trackers card with cycle start dates, responsibilities, assigned totals, status breakdowns and a view-all link."></a>
           </figure>
         </div>
         <details class="follow-up">
@@ -260,6 +290,16 @@
             <figure class="frame">
               <figcaption><span class="stage stage-after">After</span> New Assigned checklists page</figcaption>
               <a class="screenshot" href="assets/after-home-assignments.png"><img src="assets/after-home-assignments.png" width="1440" height="960" loading="lazy" alt="Dedicated Assigned checklists page listing open cycles with progress, due dates and status counts."></a>
+            </figure>
+          </div>
+        </details>
+        <details class="follow-up" id="home-cycle-roles">
+          <summary>See different responsibilities on the same checklist</summary>
+          <p class="frame-note">In this example, February is assigned and March is review only. Each entry opens its own reporting cycle.</p>
+          <div class="frames frames-single frames-detail">
+            <figure class="frame">
+              <figcaption><span class="stage stage-after">After</span> Two open cycles under separate responsibilities</figcaption>
+              <a class="screenshot" href="assets/after-home-cycle-roles.png"><img src="assets/after-home-cycle-roles.png" width="1344" height="719" loading="lazy" alt="Checklist trackers with the February cycle under Assigned to you and the March cycle of the same checklist under Reviewing."></a>
             </figure>
           </div>
         </details>

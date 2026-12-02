@@ -133,6 +133,19 @@
         </div>
         <p class="frame-note">The previous upload form had no equivalent Shared details section.</p>
       </article>
+      <article class="comparison" id="upload-details-retry">
+        <header><h3>Keep an upload when saving its details needs a retry</h3><p>The same synthetic file uploaded in both runs. If the details request fails, the updated drawer confirms the upload and offers to retry only the details.</p></header>
+        <div class="frames frames-detail">
+          <figure class="frame">
+            <figcaption><span class="stage">Before</span> Saved file reported as failed</figcaption>
+            <a class="screenshot" href="assets/before-upload-details-retry.png"><img src="assets/before-upload-details-retry.png" width="480" height="810" loading="lazy" alt="The saved Evidence.pdf upload shows Failed after its details request returns an error."></a>
+          </figure>
+          <figure class="frame">
+            <figcaption><span class="stage stage-after">After</span> Uploaded; details pending</figcaption>
+            <a class="screenshot" href="assets/after-upload-details-retry.png"><img src="assets/after-upload-details-retry.png" width="480" height="810" loading="lazy" alt="The same drawer shows Uploaded; details pending and a Retry details button."></a>
+          </figure>
+        </div>
+      </article>
       <article class="comparison" id="pdf-viewer">
         <header><h3>Read a PDF on its own page</h3><p>The reader frames the tabs and PDF controls together and gives the upload date and author their own labels.</p></header>
         <div class="frames">
@@ -172,12 +185,64 @@
           </div>
         </details>
       </article>
+      <article class="comparison" id="narrow-row-actions">
+        <header><h3>Keep approval labels and row actions in view</h3><p>At 448 pixels, the table hides the Tags column so full approval labels and document menus fit without horizontal scrolling.</p></header>
+        <div class="frames frames-detail">
+          <figure class="frame">
+            <figcaption><span class="stage">Before</span> Approval labels and menus extend past the edge</figcaption>
+            <a class="screenshot" href="assets/before-narrow-row-actions-en.png"><img src="assets/before-narrow-row-actions-en.png" width="448" height="274" loading="lazy" alt="A narrow English Library table shows tags, clips approval labels, and pushes the row menus out of view."></a>
+          </figure>
+          <figure class="frame">
+            <figcaption><span class="stage stage-after">After</span> Approval labels and menus fit</figcaption>
+            <a class="screenshot" href="assets/after-narrow-row-actions-en.png"><img src="assets/after-narrow-row-actions-en.png" width="448" height="260" loading="lazy" alt="The same English table shows complete approval labels and both row menus."></a>
+          </figure>
+        </div>
+        <details class="follow-up">
+          <summary>See the same layout in Arabic</summary>
+          <div class="frames frames-detail">
+            <figure class="frame">
+              <figcaption><span class="stage">Before</span> Right-to-left table</figcaption>
+              <a class="screenshot" href="assets/before-narrow-row-actions-ar.png"><img src="assets/before-narrow-row-actions-ar.png" width="448" height="274" loading="lazy" alt="The narrow Arabic Library table clips the approval column and row actions at the left edge."></a>
+            </figure>
+            <figure class="frame">
+              <figcaption><span class="stage stage-after">After</span> Right-to-left table</figcaption>
+              <a class="screenshot" href="assets/after-narrow-row-actions-ar.png"><img src="assets/after-narrow-row-actions-ar.png" width="448" height="260" loading="lazy" alt="The same Arabic table shows full approval labels and both row menus on the left."></a>
+            </figure>
+          </div>
+        </details>
+      </article>
     </section>
     <section class="area" id="checklists" aria-labelledby="checklists-title">
       <header class="area-heading">
         <span class="area-icon"><svg class="icon" aria-hidden="true"><use href="#icon-checklists"></use></svg></span>
         <div><h2 id="checklists-title">Checklists</h2><p>Filter the list, inspect a requirement, and find existing evidence.</p></div>
       </header>
+      <article class="comparison" id="checklist-editor-spacing">
+        <header><h3>See what’s required in a new checklist</h3><p>The first card has space below the header divider, and a red asterisk marks the required title on each requirement.</p></header>
+        <div class="frames frames-detail">
+          <figure class="frame">
+            <figcaption><span class="stage">Before</span> First card meets the divider</figcaption>
+            <a class="screenshot" href="assets/before-checklist-editor-en.png"><img src="assets/before-checklist-editor-en.png" width="495" height="1200" loading="lazy" alt="New checklist drawer with the first card against the header and no asterisk beside the Water bills requirement title."></a>
+          </figure>
+          <figure class="frame">
+            <figcaption><span class="stage stage-after">After</span> Space and a required-field marker</figcaption>
+            <a class="screenshot" href="assets/after-checklist-editor-en.png"><img src="assets/after-checklist-editor-en.png" width="495" height="1200" loading="lazy" alt="The same drawer with space beneath the header and a red asterisk beside the Water bills requirement title."></a>
+          </figure>
+        </div>
+        <details class="follow-up">
+          <summary>See the same drawer in Arabic</summary>
+          <div class="frames frames-detail">
+            <figure class="frame">
+              <figcaption><span class="stage">Before</span> Right-to-left drawer</figcaption>
+              <a class="screenshot" href="assets/before-checklist-editor-ar.png"><img src="assets/before-checklist-editor-ar.png" width="494" height="1200" loading="lazy" alt="Arabic New checklist drawer before the spacing and required-field marker fixes."></a>
+            </figure>
+            <figure class="frame">
+              <figcaption><span class="stage stage-after">After</span> Right-to-left drawer</figcaption>
+              <a class="screenshot" href="assets/after-checklist-editor-ar.png"><img src="assets/after-checklist-editor-ar.png" width="494" height="1200" loading="lazy" alt="The same Arabic drawer with space beneath the header and an asterisk beside the required title."></a>
+            </figure>
+          </div>
+        </details>
+      </article>
       <article class="comparison" id="checklist-filters">
         <header><h3>Combine status and archive filters</h3><p>The Filter menu shows counts for Draft and Published and lets you include archived checklists alongside active ones or on their own.</p></header>
         <div class="frames">
